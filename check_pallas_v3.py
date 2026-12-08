@@ -90,17 +90,6 @@ alternate_names = {"c724cb61-e974-42d3-a911-ffd4dce11eda": "iOS 14 Alternate Upd
 
 
 oses = {
-    "September 2026 iPhones": {
-        "main": asset_audiences["iOS"]["iOS release"],
-        "os_category": "iOS",
-        "default_name": "iPhone",
-        "devices": {
-            "iPhone 18 Pro": {
-                "ProductType": "iPhone19,2",
-                "HWModelStr": "V63AP",
-            },
-        },
-    },
     "iOS (devices supporting iOS 27)": {
         "main": asset_audiences["iOS"]["iOS release"],
         "os_category": "iOS",
