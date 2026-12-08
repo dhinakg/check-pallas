@@ -1,46 +1,4 @@
 {
-    "September 2026 iPhones": [
-        {
-            "name": "iOS 27.2.1 (24B156)",
-            "alternate": false,
-            "date": null,
-            "delay": 0,
-            "latest": true,
-            "imminent": false,
-            "mdm_available": true,
-            "mdm_only": false
-        },
-        {
-            "name": "iOS 27.2 (24B119)",
-            "alternate": false,
-            "date": "2027-02-07T00:00:00+00:00",
-            "delay": 43,
-            "latest": false,
-            "imminent": false,
-            "mdm_available": true,
-            "mdm_only": false
-        },
-        {
-            "name": "iOS 27.0.1 (24A446)",
-            "alternate": false,
-            "date": "2027-01-24T00:00:00+00:00",
-            "delay": 71,
-            "latest": false,
-            "imminent": false,
-            "mdm_available": true,
-            "mdm_only": false
-        },
-        {
-            "name": "iOS 27.0 (24A437)",
-            "alternate": false,
-            "date": "2026-12-27T00:00:00+00:00",
-            "delay": 85,
-            "latest": false,
-            "imminent": false,
-            "mdm_available": true,
-            "mdm_only": false
-        }
-    ],
     "iOS (devices supporting iOS 27)": [
         {
             "name": "iOS 27.2.1 (24B156)",
@@ -701,5 +659,5 @@
             "mdm_only": false
         }
     ],
-    "_date": "2026-12-08T03:16:10.994213+00:00"
+    "_date": "2026-12-08T03:23:18.069570+00:00"
 }
