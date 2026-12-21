@@ -1,11 +1,21 @@
 {
     "iOS (devices supporting iOS 27)": [
         {
-            "name": "iOS 27.3 (24C69)",
+            "name": "iOS 27.3.1 (24C101)",
             "alternate": false,
             "date": null,
             "delay": 0,
             "latest": true,
+            "imminent": false,
+            "mdm_available": true,
+            "mdm_only": false
+        },
+        {
+            "name": "iOS 27.3 (24C69)",
+            "alternate": false,
+            "date": "2027-03-21T00:00:00+00:00",
+            "delay": 7,
+            "latest": false,
             "imminent": false,
             "mdm_available": true,
             "mdm_only": false
@@ -93,11 +103,21 @@
     ],
     "iOS Legacy v4 (devices supporting up to iOS 18)": [
         {
-            "name": "iOS 18.7.12 (22H390)",
+            "name": "iOS 18.7.13 (22H401)",
             "alternate": false,
             "date": null,
             "delay": 0,
             "latest": true,
+            "imminent": false,
+            "mdm_available": true,
+            "mdm_only": false
+        },
+        {
+            "name": "iOS 18.7.12 (22H390)",
+            "alternate": false,
+            "date": "2027-03-21T00:00:00+00:00",
+            "delay": 42,
+            "latest": false,
             "imminent": false,
             "mdm_available": true,
             "mdm_only": false
@@ -161,11 +181,21 @@
     ],
     "iPadOS (devices supporting iPadOS 27)": [
         {
-            "name": "iPadOS 27.3 (24C69)",
+            "name": "iPadOS 27.3.1 (24C101)",
             "alternate": false,
             "date": null,
             "delay": 0,
             "latest": true,
+            "imminent": false,
+            "mdm_available": true,
+            "mdm_only": false
+        },
+        {
+            "name": "iPadOS 27.3 (24C69)",
+            "alternate": false,
+            "date": "2027-03-21T00:00:00+00:00",
+            "delay": 7,
+            "latest": false,
             "imminent": false,
             "mdm_available": true,
             "mdm_only": false
@@ -253,11 +283,21 @@
     ],
     "iPadOS Legacy v6 (devices supporting up to iPadOS 26)": [
         {
-            "name": "iPadOS 26.7.4 (23H226)",
+            "name": "iPadOS 26.7.5 (23H250)",
             "alternate": false,
             "date": null,
             "delay": 0,
             "latest": true,
+            "imminent": false,
+            "mdm_available": true,
+            "mdm_only": false
+        },
+        {
+            "name": "iPadOS 26.7.4 (23H226)",
+            "alternate": false,
+            "date": "2027-03-21T00:00:00+00:00",
+            "delay": 7,
+            "latest": false,
             "imminent": false,
             "mdm_available": true,
             "mdm_only": false
@@ -305,11 +345,21 @@
     ],
     "iPadOS Legacy v5 (devices supporting up to iPadOS 18)": [
         {
-            "name": "iPadOS 18.7.12 (22H390)",
+            "name": "iPadOS 18.7.13 (22H401)",
             "alternate": false,
             "date": null,
             "delay": 0,
             "latest": true,
+            "imminent": false,
+            "mdm_available": true,
+            "mdm_only": false
+        },
+        {
+            "name": "iPadOS 18.7.12 (22H390)",
+            "alternate": false,
+            "date": "2027-03-21T00:00:00+00:00",
+            "delay": 42,
+            "latest": false,
             "imminent": false,
             "mdm_available": true,
             "mdm_only": false
@@ -337,11 +387,21 @@
     ],
     "iPadOS Legacy v4 (devices supporting up to iPadOS 17)": [
         {
-            "name": "iPadOS 17.7.11 (21H461)",
+            "name": "iPadOS 17.7.12 (21H472)",
             "alternate": false,
             "date": null,
             "delay": 0,
             "latest": true,
+            "imminent": false,
+            "mdm_available": true,
+            "mdm_only": false
+        },
+        {
+            "name": "iPadOS 17.7.11 (21H461)",
+            "alternate": false,
+            "date": "2027-03-21T00:00:00+00:00",
+            "delay": 90,
+            "latest": false,
             "imminent": false,
             "mdm_available": true,
             "mdm_only": false
@@ -385,11 +445,21 @@
     ],
     "tvOS (devices supporting tvOS 27)": [
         {
-            "name": "tvOS 27.3 (24K312)",
+            "name": "tvOS 27.3.1 (24K330)",
             "alternate": false,
             "date": null,
             "delay": 0,
             "latest": true,
+            "imminent": false,
+            "mdm_available": true,
+            "mdm_only": false
+        },
+        {
+            "name": "tvOS 27.3 (24K312)",
+            "alternate": false,
+            "date": "2027-03-21T00:00:00+00:00",
+            "delay": 7,
+            "latest": false,
             "imminent": false,
             "mdm_available": true,
             "mdm_only": false
@@ -449,7 +519,7 @@
     ],
     "macOS": [
         {
-            "name": "macOS 27.3 (26C62)",
+            "name": "macOS 27.3.1 (26C91)",
             "alternate": false,
             "date": null,
             "delay": 0,
@@ -459,7 +529,7 @@
             "mdm_only": false
         },
         {
-            "name": "macOS Tahoe 26.7.4 (25G429)",
+            "name": "macOS Tahoe 26.7.5 (25G450)",
             "alternate": false,
             "date": null,
             "delay": 0,
@@ -469,7 +539,7 @@
             "mdm_only": false
         },
         {
-            "name": "macOS Sequoia 15.8.4 (24H326)",
+            "name": "macOS Sequoia 15.8.5 (24H350)",
             "alternate": false,
             "date": null,
             "delay": 0,
@@ -479,7 +549,7 @@
             "mdm_only": false
         },
         {
-            "name": "macOS Sonoma 14.8.9 (23J631)",
+            "name": "macOS Sonoma 14.8.10 (23J643)",
             "alternate": false,
             "date": null,
             "delay": 0,
@@ -514,6 +584,46 @@
             "date": null,
             "delay": 0,
             "latest": true,
+            "imminent": false,
+            "mdm_available": true,
+            "mdm_only": false
+        },
+        {
+            "name": "macOS 27.3 (26C62)",
+            "alternate": false,
+            "date": "2027-03-21T00:00:00+00:00",
+            "delay": 7,
+            "latest": false,
+            "imminent": false,
+            "mdm_available": true,
+            "mdm_only": false
+        },
+        {
+            "name": "macOS Tahoe 26.7.4 (25G429)",
+            "alternate": false,
+            "date": "2027-03-21T00:00:00+00:00",
+            "delay": 7,
+            "latest": false,
+            "imminent": false,
+            "mdm_available": true,
+            "mdm_only": false
+        },
+        {
+            "name": "macOS Sequoia 15.8.4 (24H326)",
+            "alternate": false,
+            "date": "2027-03-21T00:00:00+00:00",
+            "delay": 7,
+            "latest": false,
+            "imminent": false,
+            "mdm_available": true,
+            "mdm_only": false
+        },
+        {
+            "name": "macOS Sonoma 14.8.9 (23J631)",
+            "alternate": false,
+            "date": "2027-03-21T00:00:00+00:00",
+            "delay": 90,
+            "latest": false,
             "imminent": false,
             "mdm_available": true,
             "mdm_only": false
@@ -639,5 +749,5 @@
             "mdm_only": false
         }
     ],
-    "_date": "2026-12-21T16:41:31.810637+00:00"
+    "_date": "2026-12-21T23:18:10.748586+00:00"
 }
