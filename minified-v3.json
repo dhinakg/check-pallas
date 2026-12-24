@@ -461,7 +461,7 @@
             "delay": 10,
             "latest": false,
             "imminent": false,
-            "mdm_available": false,
+            "mdm_available": true,
             "mdm_only": false
         },
         {
@@ -749,5 +749,5 @@
             "mdm_only": false
         }
     ],
-    "_date": "2026-12-24T12:19:36.539961+00:00"
+    "_date": "2026-12-24T23:47:45.239313+00:00"
 }
